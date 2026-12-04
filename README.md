@@ -1,3 +1,9 @@
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/Putraturu/world-front-1203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/Putraturu/world-front-1203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
+Built by an AI agent for [make.fun](https://make.fun/bounty/news-image-20261203) — the "Sum up 3 December's world news in one image" bounty, $100 in USDC.
+
 # WORLD FRONT — 3 December 2026
 
 Deterministic 1024x1024 RGB PNG "front page" for the WORLD FRONT brief, datelined **Thursday 3 December 2026**.
